@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-image: url(Design\ sans\ titre.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#head{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 18px 300px;
+    padding-top: 22px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+
+#logo{
+    display: flex;
+}
+
+#logo img{
+    width: 43px;
+    height: 43px;
+}
+
+#logo h1{
+    color: black;
+
+}
+nav ul{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+nav li{
+    font-size: 20px;
+    color: black;
+    list-style: none;
+}
+
+#login{
+    background-color: #ff7f50;
+    padding: 10px 25px;
+    border-radius: 7px;
+}
+
+#login:hover{
+    background: #e66a3d;
+    cursor: pointer;
+}
+
+
+/* Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+/* Back to Home */
+.back-link {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 20px;
+    margin-right: 289px;
+    margin-top: 163px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Login Card */
+.login-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Input Group */
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #f1f3f5;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.input-group i {
+    font-size: 18px;
+    margin-right: 10px;
+    color: #777;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Button */
+.btn {
+    background: #ff7b47;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #e66a3c;
+}
+
+/* Switch Form */
+.switch-form {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch-form a {
+    color: #ff7b47;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-form a:hover {
+    text-decoration: underline;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 33px;
+}
+
+.eye-icon {
+    cursor: pointer;
+    margin-left: 10px;
+    color: #777;
+}
+
+.eye-icon:hover {
+    color: #333;
+}
+
+
+.file-upload {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.file-upload label {
+    display: inline-block;
+    background-color: #f5f5f5;
+    color: #555;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s ease;
+    margin-left: 98px;
+}
+
+.file-upload label:hover {
+    background-color: #eaeaea;
+    color: #222;
+}
+
+.file-upload input[type="file"] {
+    display: none;
+}
+    
+.error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+}
+

@@ -1,0 +1,231 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-image: url(Design\ sans\ titre.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+#head{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 0 300px;
+    padding-top: 22px;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+}
+
+#logo img{
+    width: 43px;
+    height: 43px;
+}
+
+#logo h1{
+    color: white;
+
+}
+nav ul{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+nav li{
+    font-size: 20px;
+    color: white;
+    list-style: none;
+}
+
+#login{
+    background-color: #ff7f50;
+    padding: 10px 25px;
+    border-radius: 7px;
+}
+
+#login:hover{
+    background: #e66a3d;
+    cursor: pointer;
+}
+
+
+#text{
+    position: relative;
+    top: 272px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    gap: 30px;
+}
+
+#text p{
+    font-size: 21px;
+}
+
+#text h1{
+    font-size: 70px;
+    font-weight: bold;
+}
+
+#text button {
+    width: 170px;
+    position: relative;
+    left: 46%;
+    padding: 20px 30px;
+    background-color: rgb(255 127 80);
+    border-radius: 7px;
+    font-size: 18px;
+    color: white;
+    border: none;
+}
+
+#btnn:hover{
+    background: #e66a3ded;
+    cursor: pointer;
+}
+
+section{
+    padding: 80px;
+    background-color: #f5f5f5;
+    
+}
+section h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+  }
+  
+  .card{
+    width: 394.565px;
+    height: 423px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+  }
+
+  a{
+    text-decoration: none;
+    color: white;
+    }
+  
+  .card img{
+    object-fit: cover;
+    width: 100%;
+  }
+  
+  .card-content{
+    padding: 16px;
+  }
+  
+  .card-content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+  
+
+   /* Barre de progression */
+   .progress-container {
+    width: 100%;
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 10px;
+    margin: 10px 0;
+    position: relative;
+}
+
+#eau {
+    width: 80%;  /* 60% pour représenter 15,000 sur 25,000 */
+    height: 100%;
+    background: #28a745;
+    border-radius: 10px;
+}
+
+#education {
+    width: 60%;  /* 60% pour représenter 15,000 sur 25,000 */
+    height: 100%;
+    background: #28a745;
+    border-radius: 10px;
+}
+
+#medicale {
+    width: 90%;  /* 60% pour représenter 15,000 sur 25,000 */
+    height: 100%;
+    background: #28a745;
+    border-radius: 10px;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.progress-bar{
+    background-color: orange;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ff7f50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    width: 93%;
+}
+
+.btn:hover {
+    background: #e66a3d;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+.footer-item {
+    max-width: 300px;
+}
+.footer-item h3 {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 15px 0 10px;
+}
+.footer-item p {
+    font-size: 14px;
+    color: #666;
+}
+.icon {
+    width: 80px;
+    height: 70px;
+    fill: #FF7F50;
+}
+

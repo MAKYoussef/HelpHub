@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>Dlogin</title>
+</head>
+<body>
+
+    <section>
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Home</a>
+            
+            <div class="login-card">
+                <h2>Sign in to your account</h2>
+                <p>Welcome back! Please enter your details</p>
+    
+                <form method="post" action="Dlogin.php">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input id="pseudo" name="pseudo" type="text" placeholder="Enter votre pseudo" required>
+                    </div>
+    
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input id="mdp" name="mdp" type="password" placeholder="Enter votre password" required>
+                    </div>
+    
+                    <button onclick="return control_donateur_log_in()" type="submit" class="btn">Sign in</button>
+                </form>
+    
+                <p class="switch-form">Don't have an account? <a href="D_sign_in.html">Sign up</a></p>
+            </div>
+        </div>
+    </section>
+    <script src="control.js"></script>
+</body>
+</html>
